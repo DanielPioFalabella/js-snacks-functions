@@ -7,7 +7,7 @@ const newArray = [];
 // Dichiara la funzione qui.
 function firstLetterArray(names) {
     for(let i = 0; i < names.length; i++ ) {
-        const firstLetter = names[i][0]; // in questo modo sto dicendo di prendere la prima lettera dell'indice (che sarebbe quella in indice 0)
+        const firstLetter = names[i][0]; // in questo modo sto dicendo di prendere la prima lettera dell'indice (che sarebbe quella in posizione 0)
         newArray.push(firstLetter); // sto dicendo di aggiungerla al nuovo array
     }
     return newArray
